@@ -1,6 +1,6 @@
 ## What?
 
-This page outlines how to use the project on a Mac machine.
+This page outlines how to use the project on a MacOS machine.
 
 ## Steps
 

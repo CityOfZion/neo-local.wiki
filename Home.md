@@ -4,7 +4,9 @@ TODO
 
 ## Install
 
-- [Install (Linux)](wiki/Install-(Linux))
+- [Linux](wiki/Install-(Linux))
+- [Mac](wiki/Install-(Mac))
+- [Windows](wiki/Install-(Windows))
 
 ## Usage
 

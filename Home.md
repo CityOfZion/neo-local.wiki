@@ -10,7 +10,9 @@ TODO
 
 ## Usage
 
-TODO
+- [Linux](wiki/Usage-(Linux))
+- [Mac](wiki/Usage-(Mac))
+- [Windows](wiki/Usage-(Windows))
 
 ## Services
 

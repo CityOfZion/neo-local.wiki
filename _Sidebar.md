@@ -1,0 +1,1 @@
+Join the <b><a href="https://discord.cityofzion.io/" target="_blank">Discord</a></b> for direct support!

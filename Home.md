@@ -4,7 +4,7 @@ TODO
 
 ## Install
 
-TODO
+- [Install (Linux)](wiki/Install-(Linux))
 
 ## Usage
 

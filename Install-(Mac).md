@@ -1,5 +1,9 @@
 > If anything on this page is **incorrect** or **does not work**, then please raise a new [Github issue](https://github.com/CityOfZion/neo-local/issues/new)!
 
-# Install (Mac)
+## What?
+
+TODO
+
+## Steps
 
 TODO

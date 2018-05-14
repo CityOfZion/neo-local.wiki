@@ -18,4 +18,4 @@ Change to the newly cloned directory on your machine:
 cd ./neo-local
 ```
 
-Install **Docker** and **Docker Compose** dependencies by using the [Docker for Mac](https://docs.docker.com/docker-for-mac/install/) installer.
+Install the **Docker** and **Docker Compose** dependencies by using the [Docker for Mac](https://docs.docker.com/docker-for-mac/install/) installer.

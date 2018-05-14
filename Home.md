@@ -23,6 +23,10 @@ The project is made up of the following services:
 - [neo-scan](https://github.com/CityOfZion/neo-scan) (block explorer)
 - [postgres](https://hub.docker.com/_/postgres/) (database for neo-scan)
 
+## Block Explorer
+
+View what is happening on your local blockchain: [http://localhost:4000](http://localhost:4000)
+
 ## Troubleshooting
 
 If you have an issue then please contact any of the 

@@ -1,5 +1,3 @@
-> If anything on this page is **incorrect** or **does not work**, then please raise a new [Github issue](https://github.com/CityOfZion/neo-local/issues/new)!
-
 ## What?
 
 This page outlines how to install the project on a Windows machine.

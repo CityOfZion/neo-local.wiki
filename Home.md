@@ -1,6 +1,6 @@
 ## What?
 
-TODO
+The page outlines the different sections of the project's documentation, along with some additional information at the bottom.
 
 ## Install
 

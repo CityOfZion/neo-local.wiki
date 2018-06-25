@@ -10,7 +10,9 @@ After cloning this repo locally, you need to add the wallet file(s) to the local
 ./wallets
 ```
 
-After doing this, start the stack (see the [Usage](https://github.com/CityOfZion/neo-local/wiki#usage) section of the wiki). After doing so you will find your wallet file(s) mounted within the [neo-python](https://github.com/CityOfZion/neo-python) container, in the following directory:
+After doing this, start the stack (see the [Usage](https://github.com/CityOfZion/neo-local/wiki#usage) section of the wiki). 
+
+After doing so you will find your wallet file(s) mounted within the [neo-python](https://github.com/CityOfZion/neo-python) container, in the following directory:
 
 ```
 ./wallets

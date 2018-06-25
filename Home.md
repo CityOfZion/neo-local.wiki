@@ -27,6 +27,10 @@ The project is made up of the following services:
 
 View what is happening on your local blockchain: [http://localhost:4000](http://localhost:4000)
 
+## Configuration
+
+- [Mounting Wallet Files](wiki/Mounting-Wallet-Files)
+
 ## Troubleshooting
 
 If you have an issue then please contact any of the 

@@ -35,6 +35,8 @@ Request NEO/GAS: [http://localhost:4002](http://localhost:4002)
 ## Configuration
 
 - [Mounting Wallet Files](wiki/Mounting-Wallet-Files)
+- [Customizing the faucet](https://github.com/CityOfZion/neo-local/wiki/Customizing-the-faucet)
+
 
 ## Troubleshooting
 

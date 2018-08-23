@@ -34,7 +34,7 @@ Request NEO/GAS: [http://localhost:4002](http://localhost:4002)
 
 ## Configuration
 
-- [Customizing the Faucet](wiki/Customizing-the-Faucet)
+- [Customising the Faucet](wiki/Customising-the-Faucet)
 - [Mounting Wallet Files](wiki/Mounting-Wallet-Files)
 
 ## Troubleshooting

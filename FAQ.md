@@ -4,10 +4,9 @@ Page offering solutions to common problems.
 
 ## Outline
 
-- [Something isn't working!?](#something-isnt-working)
+- [Error when running `make run`](#it-did-not)
 
 ---
 
-#### Something isn't working?!
-
+#### Error when running `make run`
 Foo

@@ -1,5 +1,10 @@
-## Analyzing the default setup
-```
+## What?
+
+This page describes how to configure the [neo-local-faucet](https://github.com/CityOfZion/neo-local-faucet) container that is within the **neo-local** stack.
+
+## Analysing the default setup
+
+```yaml
 neo-faucet: 
   container_name: neo-faucet
   depends_on: 

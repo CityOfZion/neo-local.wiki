@@ -2,7 +2,7 @@
 
 This page describes how to configure the [neo-local-faucet](https://github.com/CityOfZion/neo-local-faucet) container that is within the **neo-local** stack.
 
-## Analysing the default setup
+## Default Setup
 
 ```yaml
 neo-faucet: 
@@ -18,34 +18,37 @@ neo-faucet:
     - "4002:4002"
 ```
 
-The standard setup has the port opened at `4002` and is connected to the Neoscan instance over the `neo-scan:4000` address.
+The standard setup has the port opened at `4002` and is connected to the NeoScan instance over the `neo-scan:4000` address.
 
-## Customizable parameters
-Per the documentation at [the neo-local-faucet repo](https://github.com/CityOfZion/neo-local-faucet), the following parameters can be edited:
-* Neoscan url
-* Faucet url and port
+## Customisable Parameters
+
+Per the documentation of the [neo-local-faucet](https://github.com/CityOfZion/neo-local-faucet) repo, the following parameters can be edited:
+
 * Admin account
-* NEO and GAS rewards
 * Block wait time
+* Faucet URL and port
+* NEO and GAS rewards
+* NeoScan URL
 
 Use the environment variables in the docker-compose.yml to push them to the neo-local-faucet application.
 
-**NOTE!** if the faucet isn't used locally, it is advised to edit `FAUCET_ADDRESS` to avoid CORS issues.
+**Note**: if the faucet isn't used locally, it is advised to edit `FAUCET_ADDRESS` to avoid CORS issues.
 
 ## Example
+
 The following setup has changed the port, reward size and block wait time
 
-```
+```yaml
 neo-faucet: 
   container_name: neo-faucet
   depends_on: 
     - neo-scan
   environment: 
-    NEOSCAN: "neo-scan:4000"
-    PORT: "4200"
-    NEO_REWARD: "1000"
     GAS_REWARD: "5000"
+    NEO_REWARD: "1000"
+    NEOSCAN: "neo-scan:4000"
     MIN_BLOCK: "30000"
+    PORT: "4200"
   image: cityofzion/neo-local-faucet
   links: 
     - "neo-scan:4000"
@@ -53,4 +56,4 @@ neo-faucet:
     - "4200:4200"
 ```
 
-**NOTE!** if you change the `PORT`, do make sure you edit the `ports` section as well (as shown in this example)
+**Note**: if you change the `PORT`, do make sure you edit the `ports` section as well (as shown in this example)

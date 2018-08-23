@@ -8,7 +8,7 @@ Page offering solutions to common problems.
 
 ---
 
-#### Error when running `make run`
+### Error when running `make run`
 
 This can be linked to a number of generic Docker issues so it is worth ruling these out before investigating if it is an issue with neo-local.
 

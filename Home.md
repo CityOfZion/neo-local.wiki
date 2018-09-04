@@ -4,7 +4,7 @@ The page outlines the different sections of the project's documentation, along w
 
 ## FAQ
 
-**Read the [FAQ](wiki/FAQ) first if you encounter a problem.**
+**Read the [FAQ](wiki/FAQ) first** if you encounter a problem.
 
 ## Install
 

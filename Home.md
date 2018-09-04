@@ -2,6 +2,10 @@
 
 The page outlines the different sections of the project's documentation, along with some additional information at the bottom.
 
+## FAQ
+
+**Read the [FAQ](wiki/FAQ) first if you are having issues.**
+
 ## Install
 
 - [Linux](wiki/Install-(Linux))

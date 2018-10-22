@@ -32,10 +32,6 @@ The project is made up of the following services:
 
 View what is happening on your local blockchain: [http://localhost:4000](http://localhost:4000)
 
-## Developer Faucet
-
-Request NEO/GAS: [http://localhost:4002](http://localhost:4002)
-
 ## Configuration
 
 - [Customising the Faucet](wiki/Customising-the-Faucet)

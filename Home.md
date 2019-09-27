@@ -42,7 +42,7 @@ View what is happening on your local blockchain: [http://localhost:4000](http://
 
 If you have an issue then please contact any of the 
 [contributors](https://github.com/CityOfZion/neo-local/graphs/contributors) on the 
-[NEO Discord](https://discord.cityofzion.io), or create an [issue](https://github.com/CityOfZion/neo-local/issues/new).
+[Slack City of Zion](https://cityofzion.slack.com/), or create an [issue](https://github.com/CityOfZion/neo-local/issues/new).
 
 The **Makefile** is designed to simplify the setup process, however in doing so it can 
 obscure debugging. Thus it is recommended to run the Docker commands manually if you encounter 

@@ -1,3 +1,3 @@
 <p align="center">
-Join the <b><a href="https://discord.cityofzion.io/">Discord</a></b> for direct support!
+Join our neo-local <b><a href="https://cityofzion.slack.com/">Slack</a></b> channel for direct support!
 </p>

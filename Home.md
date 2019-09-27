@@ -25,9 +25,9 @@ The project is made up of the following services:
 - [neo-local-faucet](https://github.com/CityOfZion/neo-local-faucet) (dev faucet)
 - [neo-privatenet](https://hub.docker.com/r/cityofzion/neo-privatenet/) (consensus nodes)
 - [neo-python](https://github.com/CityOfZion/neo-python) (development CLI)
-- [neo-scan-api](https://github.com/CityOfZion/neo-scan) (block explorer)
-- [neo-scan-sync](https://github.com/CityOfZion/neo-scan) (block explorer)
+- [neo-scan](https://github.com/CityOfZion/neo-scan) (block explorer)
 - [postgres](https://hub.docker.com/_/postgres/) (database for neo-scan)
+- [autoheal](https://github.com/willfarrell/docker-autoheal) (Service Health Management)
 
 ## Block Explorer
 
